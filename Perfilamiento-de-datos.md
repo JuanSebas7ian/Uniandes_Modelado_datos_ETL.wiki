@@ -15,12 +15,12 @@ Supuestos: el radio de cobertura es de 40Km. En caso de tener múltiples cobertu
 
 Con estos análisis ellos quieren respuestas para:
 
-El número de pasajeros transportados en un rango de fechas de aeropuertos Internacionales a Colombia.
-La carga transportada en un rango de fechas de aeropuertos Internacionales a Colombia.
-La carga desaprovechada en un rango de fechas de aeropuertos Internacionales a Colombia.
-El número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a Colombia.
-El porcentaje de cobertura Internacional, por rango de fechas, nacional o regional por departamentos de Colombia.
-El número de pasajeros transportados en un rango de fechas de aeropuertos Nacionales de Colombia.
-La carga transportada en un rango de fechas de aeropuertos Nacionales de Colombia.
-La cantidad de pasajeros salientes y entrantes a través del tiempo por departamentos de Colombia.
-La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
+1. El número de pasajeros transportados en un rango de fechas de aeropuertos Internacionales a Colombia.
+2. La carga transportada en un rango de fechas de aeropuertos Internacionales a Colombia.
+3. La carga desaprovechada en un rango de fechas de aeropuertos Internacionales a Colombia.
+4. El número de puestos desaprovechados en un rango de fechas de aeropuertos Internacionales a Colombia.
+5. El porcentaje de cobertura Internacional, por rango de fechas, nacional o regional por departamentos de Colombia.
+6. El número de pasajeros transportados en un rango de fechas de aeropuertos Nacionales de Colombia.
+7. La carga transportada en un rango de fechas de aeropuertos Nacionales de Colombia.
+8. La cantidad de pasajeros salientes y entrantes a través del tiempo por departamentos de Colombia.
+9. La cantidad de carga aérea saliente y entrante a través del tiempo por departamentos de Colombia.
