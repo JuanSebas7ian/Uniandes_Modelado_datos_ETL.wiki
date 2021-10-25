@@ -22,10 +22,10 @@ El proceso seguido para la realizacion del informe fue el siguiente:
 
 5. A continuacion se indican y se explican los KPI seleccionados 
    > En el Tablero 1, 
-      * cuenta con dos stacked area chart, donde se podra visualizar la relacion entre, pasajeros, sillas y puestos desaprovechados, en el 
+   * cuenta con dos stacked area chart, donde se podra visualizar la relacion entre, pasajeros, sillas y puestos desaprovechados, en el 
      intervalo entre 2010 y 2013. 
-     * Dos graficos de barras donde se visualizan l arelacion entre la cantidad de pasajeros que salen y la cantidad de pasajeros que ingresa.
-     * Dos Waterfall chart donde se puede visualizar la cantidad de carga en el tiempo y la cantidad de pasajeros en el tiempo
+   * Dos graficos de barras donde se visualizan l arelacion entre la cantidad de pasajeros que salen y la cantidad de pasajeros que ingresa.
+   * Dos Waterfall chart donde se puede visualizar la cantidad de carga en el tiempo y la cantidad de pasajeros en el tiempo
    > En el Tablero 2,
      *  Una tabla donde se visualiza la cantidad de vuelos por tipo y departamento, donde en la cantidad de vuelos se visualiza un KPI que cumple con los 
         siguiente 
