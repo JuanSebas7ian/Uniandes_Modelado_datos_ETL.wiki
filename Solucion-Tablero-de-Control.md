@@ -5,15 +5,15 @@
 El proceso seguido para la realizacion del informe fue el siguiente:
 
 1. Desde Jupyter notebook, cargue los archivos:
-                  *  Aeropuertos.csv
-                  *  Vuelos.csv
-                  *  Matriz de distancias entre aeropuertos y centros poblados de Colombia1.csv
-                  *  Cobertura de Aerea de Centros Poblados por Categoria de Aeropuerto1.csv
+   *  Aeropuertos.csv
+   *  Vuelos.csv
+   *  Matriz de distancias entre aeropuertos y centros poblados de Colombia1.csv
+   *  Cobertura de Aerea de Centros Poblados por Categoria de Aeropuerto1.csv
 
 2. Realice un perfilamiento y limpieza de datos y exporte los archivos:
-                  *  airports_perfilado.csv
-                  *  flights_perfilado.csv
-                  *  Cobertura de Aerea de Centros Poblados por Categoria de Aeropuerto1.csv
+   *  airports_perfilado.csv
+   *  flights_perfilado.csv
+   *  Cobertura de Aerea de Centros Poblados por Categoria de Aeropuerto1.csv
 
 4. Estructura del tablero de control
     > Tablero 1: CARGA-PASAJEROS, en el que se cuentran las visualizaciones y relacion entre los KPI de cantidad pasajeros y de carga en los vuelos
