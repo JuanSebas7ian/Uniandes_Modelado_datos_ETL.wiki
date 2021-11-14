@@ -1,1 +1,0 @@
-# Modelo dimensional del proyecto y creación de tablas en una base de datos
