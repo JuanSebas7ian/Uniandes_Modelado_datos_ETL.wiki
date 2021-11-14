@@ -1,0 +1,1 @@
+Diagrama y descripción del modelo dimensional
