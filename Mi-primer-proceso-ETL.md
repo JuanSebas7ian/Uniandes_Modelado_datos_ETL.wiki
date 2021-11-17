@@ -2,7 +2,7 @@
 
 [Diagrama de descripción del modelo multidimensional](https://app.genmymodel.com/api/projects/_95nR0EZvEeyo8oS76GR6Gg/diagrams/_95n44kZvEeyo8oS76GR6Gg/svg)
 
-
+[Archivos de soporte](https://github.com/JuanSebas7ian/Mi_primer_proceso-ETL_ajustado)
 
 # Diagrama y descripción del proceso de ETL propuesto.
 
