@@ -182,5 +182,36 @@ for i in range(len(acinfra)):
     lista.append(cont)
 acinfra['id_aeropuerto']=lista
 
+#creacion de columna id
+cont=0
+lista=[]
+for i in range(len(vuelos_e2)):
+    cont+=1
+    lista.append(cont)
+vuelos_e2['id_vuelos']=lista
 
+# Eliminacion de columnas de la tabla de hechos
+RegistroDeVuelos=RegistroDeVuelos.drop(['ano', 'mes', 'origen', 'destino', 'tipo_equipo', 'tipo_vuelo',
+       'trafico', 'empresa','fecha','sigla',
+       'iata', 'nombre', 'municipio', 'departamento', 'categoria', 'latitud',
+       'longitud', 'propietario', 'explotador','pbmo', 'elevacion', 'resolucion', 'fecha_construccion',
+       'fecha_vigencia', 'clase', 'tipo','gcd_departamento', 'gcd_municipio', 'Ano'], axis=1)
+
+# Agregar de columnas de la tabla de hechos
+RegistroDeVuelos['D_Regional']=cobertura_aerea['D_Regional']
+RegistroDeVuelos['distancia']=cobertura_aerea['distancia']
+RegistroDeVuelos['D_Aerodromo']=cobertura_aerea['D_Aerodromo']
+RegistroDeVuelos['D_Nacional']=cobertura_aerea['D_Nacional']
+RegistroDeVuelos['D_Internacional']=cobertura_aerea['D_Internacional']
+RegistroDeVuelos['id_cobertura']=cobertura_aerea['Codigo_Centro_Poblado']
+
+# Visualizacion de valores nulos
+null_exploration(RegistroDeVuelos)
+
+# Exportar tablas para posterior creacion de dimensiones
+vuelos_e2.to_csv(PATH+'vuelos_e2f.csv')
+acinfra.to_csv(PATH+'aeropuertos_c_infra.csv')
+cobertura_aerea.to_csv(PATH+'cobertura_aerea.csv')
+matriz_dis.toPandas().to_csv(PATH+'matriz_distancia.csv')
+RegistroDeVuelos.to_csv(PATH+'RegistroDeVuelos.csv')
 `
