@@ -73,4 +73,6 @@ La coherencia del cubo con la base de datos y la descripción de uso del anális
 
 # Entregable 3 - Evaluación cualitativa a otro grupo
 
+[Tablero Power Bi](https://app.powerbi.com/view?r=eyJrIjoiY2M2ZTdhYTAtNDg0Yi00NjhmLWJkMTUtNjE3NzlkNTkxNGI1IiwidCI6ImZhYmQwNDdjLWZmNDgtNDkyYS04YmJiLThmOThiOWZiOWNjYSIsImMiOjR9)
+
 Entendiendo que esta entrega se debe realizar antes, la evaluación cualitativa a otro grupo se realizará en otra sección de la Wiki.
